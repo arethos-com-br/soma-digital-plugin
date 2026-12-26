@@ -2,6 +2,8 @@
 
 Plugin público de edição da Soma Digital (ChatGPT/Codex e Claude). O que é instalado fica em `plugin/`; este arquivo e o `README.md` são para quem desenvolve. Sem dados de cliente aqui.
 
+**Antes de criar, mudar ou nomear qualquer coisa:** [`MAPA.md`](MAPA.md) tem o escopo, o vocabulário, a regra de nomes e a forma dos playbooks; [`modelo/SKILL.md`](modelo/SKILL.md) é o molde de skill nova. Antes do push, rode `python3 -I conferir.py` (no Windows, `py -I conferir.py`).
+
 ## Aprendizados (não repetir)
 
 Erros que já aconteceram, com a regra que os evita. Leia antes de mexer no `montar-video`.
