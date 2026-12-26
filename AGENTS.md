@@ -62,5 +62,6 @@ Erros que já aconteceram, com a regra que os evita. Leia antes de mexer no `mon
 - O agente deve seguir a receita, usar os pacotes locais e descrever somente o que aparece no resultado do render. Se o script falhar, pare e informe o erro; não o copie nem o contorne em silêncio. O que puder ser decidido no script deve ficar definido nele.
 
 **Repositório**
+- Skill nova ou mudança entra na `develop`, é testada num caso real e só então vai para a `main`, que é o que as pessoas instalam. As duas são públicas. Quem promove ou descarta é a Soma.
 - Nada de `.pyc`, mídia, links, identificadores ou dados pessoais de clientes no repositório público; use fixtures sintéticas e mantenha referências reais localmente.
 - Versão sobe nos dois manifestos (`plugin/plugin.json` e `plugin/.claude-plugin/plugin.json`).
